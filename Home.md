@@ -1,8 +1,5 @@
 <!DOCTYPE html>
 <html>
-<head>
-    <title>High-Level System Description</title>
-</head>
 <body>
     <h1>City Simulation System - High-Level Overview</h1>
     <p>This simulation models the development of a city over time, based on specified configurations and rules. It includes components for managing different types of zones (residential, commercial, industrial), pollution, and an analysis tool for detailed inspection of the region.</p>
