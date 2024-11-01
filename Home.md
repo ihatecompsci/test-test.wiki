@@ -4,30 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Point Class Documentation</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
-            margin: 20px;
-        }
-        h1, h2, h3 {
-            color: #333;
-        }
-        code {
-            background-color: #f4f4f4;
-            padding: 2px 4px;
-            border-radius: 3px;
-        }
-        .function {
-            margin-bottom: 20px;
-        }
-        .function h3 {
-            margin: 10px 0;
-        }
-    </style>
-</head>
-<body>
-
+    
 <h1>Point Class Documentation</h1>
 
 <h2>Overview</h2>
